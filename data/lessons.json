@@ -3541,6 +3541,53 @@
    ],
    "status": "仮説",
    "adoption_count": 0
+  },
+  {
+   "id": "L195",
+   "date": "2026-12-02",
+   "category": "サプライズ監査・米政権がエヌビディアへの政府出資を検討との報道(半導体・人工知能関連の予測に『政府が株主になる』分岐が無かった)",
+   "lesson": "12/1(米国時間)、『米政権がエヌビディアの株式を政府が持つ案を本気で検討している』と複数の米メディアが報じ(ホワイトハウス当局者の話として)、同社の前経営トップが議会の聞き取りに応じた日と重なって、同社株は上昇、半導体株と人工知能関連株が買われた(S&P500は約+0.8%、ナスダック100は約+1.6%。取得時点の途中値を含む)。期日が今週のopen予測と照合すると、半導体株指数のP-E309とナスダック100のP-E317には『議会の聞き取りを無難に通過して上昇』『政権による個別の輸出許可・捜査の発表』『経営トップ・取締役会をめぐる人事の急変』はあったが、『政府が出資して株主になる(政府が後ろ盾になる)』という分岐は無かった。値動きの向き(上昇)は考慮シナリオの内側、きっかけは外側(半分外)。11/28には大統領が同社の取締役会に前経営トップの復帰を働きかけたと発言しており(L192に記録)、政権が個別企業の経営に直接かかわる流れはすでに見えていた。米政府は過去にも半導体大手の株式を取得しており、前例もあった。同じ期間の他の事象は内側:原油の急騰(WTI+4.8%。ホルムズ海峡のタンカーへの攻撃。P-E315の『中東の供給不安で急騰』)、ドル円の160円台(P-E307の『米指標が強くドル高で160円台』『ユーロ圏物価が弱ければユーロ安主導のドル高が加速』)、米10年債利回りの5%台(P-E308の『指標が底堅く5.0%台』『求人件数で届く』)、ユーロ圏物価の下振れ(P-E305の『原油安が効いて鈍化』)、産油国会合の決定先送り(P-E289の『無風』)、韓国の市場安定策(教訓L183)。今後、(a)個別の大企業が議会・政権の標的になっている局面で、その企業の比重が大きい指数(半導体株指数・ナスダック100・FANG+)を対象にする予測には、『罰する方向(規制・捜査・輸出制限)』だけでなく『抱え込む方向(政府出資・資本参加・国策としての支援)』の分岐を1行入れる、(b)大統領が個別企業の人事や経営に言及した時は、次の一手として出資・補助・契約の優遇も想定する、(c)政府出資の報道は『検討』の段階で、実現するか・条件(議決権、価格)はどうかが未確定。1日の株高で方向を決め打ちしない。適用範囲は今回の1件に基づく仮説。新規予測の乱造はしない。",
+   "regime_tags": [
+    "surprise_audit",
+    "government_stake",
+    "semiconductors",
+    "ai",
+    "policy_intervention",
+    "scenario_coverage",
+    "headline_risk"
+   ],
+   "evidence": [
+    "Google News RSS経由で見出し確認(取得2026-12-02 04:3x〜04:5x JST、記事本文は未取得) https://news.google.com/rss/search?q=Nvidia+government+stake+when:2d :Bloomberg『Trump Administration Weighs Taking Nvidia Stake, Report Says』2026-12-01、Semafor『Trump serious about Nvidia stake as White House monitors Huang』2026-12-01、Barron's『Nvidia Gains on Trump's Government Stake Plan as Huang Heads to Washington』2026-12-01、MarketWatch『Trump reportedly wants a U.S. stake in Nvidia. Here's how past bets have paid off.』2026-12-01",
+    "TradingEconomics 米国株ページ https://tradingeconomics.com/united-states/stock-market (12/1『US Stocks Rise on Tuesday』:S&P500 約+1%・ナスダック+1.5%超、エヌビディアは政府出資の報道で上昇、長期金利は反発、求人件数は2年ぶり高水準) 取得2026-12-02 04:3x〜04:5x JST",
+    "Google News RSS経由で見出し確認(取得2026-12-02 04:3x〜04:5x JST) https://news.google.com/rss/search?q=markets+OR+stocks+OR+yen+OR+oil+OR+Treasury+when:1d :WSJ『Oil Prices Soar Amid Persistent Middle East Attacks』、Bloomberg『Yen at Weakest Since July Puts Traders on Intervention Watch』、CNBC『10-year Treasury yield moves back above 5%』、AP『Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off』(いずれも2026-12-01)",
+    "Yahoo!Finance chart API(CL=F 12/1暫定86.32ドル〈前日比+4.76%〉、JPY=X 12/1暫定160.839円、^TNX 12/1暫定5.048%) 取得2026-12-02 04:36 JST",
+    "data/predictions.json P-E309・P-E317・P-E315・P-E307・P-E308のconsidered_scenarios(2026-12-02時点)"
+   ],
+   "status": "仮説",
+   "adoption_count": 0
+  },
+  {
+   "id": "L196",
+   "date": "2026-12-02",
+   "category": "採点からの教訓(P-E305)・事前に決めた『途中でpを動かす条件』は、申し送りに書いただけでは実行されない。発表時刻より前のrunで機械的に確認する",
+   "lesson": "ユーロ圏の11月消費者物価の予測P-E305(+4.1%以上、p=0.27)は、結果+3.7%で外れた(Brier0.0729)。この予測には『公表前に出るドイツの速報が前月から0.2ポイント以上鈍化したらp=0.18へ下げる』という更新条件を事前登録してあった。ドイツの速報(11/30 22:00 JST公表、欧州基準の前年比)は+2.9%→+2.7%で条件に当たっていたが、12/1朝のrunでは適用されず、pは0.27のままユーロ圏の公表(12/1 19:00 JST)を迎えた。11/27・11/28の作業記録には『12/1朝に確認して適用』と申し送りがあり、条件も数字も決まっていたのに、実行だけが抜けた。条件どおり下げていればBrierは0.0324で、失点は半分以下だった。結果を知った後でpを直すのは後知恵になるため、採点は0.27のまま行った。事前に決めた更新は『判断』ではなく『作業』で、抜けると成績が悪くなるだけでなく、『事前登録どおりに動く』という仕組みへの信頼が傷む。今後、(a)検証部は毎朝の採点の前に、openの全予測のscoring_specとp_historyから『中間確認』『更新幅』『適用する』を機械的に拾い、前日までに条件の材料が公表済みのものを先に処理する(申し送りの文章には頼らない)、(b)更新条件を事前登録する時は、材料の公表時刻と、それを確認するrunの日付を予測のwatch欄に書く、(c)適用が漏れたまま期日を迎えた場合は、pを書き換えず、漏れた事実と『適用していた場合のBrier』をresultに併記する(今回の扱いを標準にする)。適用範囲は今回の1件に基づく仮説。",
+   "regime_tags": [
+    "event_scoring",
+    "process",
+    "pre_registration",
+    "interim_update",
+    "handoff",
+    "calibration",
+    "inflation"
+   ],
+   "evidence": [
+    "data/predictions.json P-E305(2026-12-02採点・外れ、p=0.27、Brier0.0729。scoring_spec『ドイツの前年比が前月から…-0.2ポイント以上鈍化ならp=0.18へ』、p_historyの最終行は2026-11-28『12/1朝のrunで実績を確認して適用する』で、12/1の行が無い)",
+    "みんかぶFX 経済指標カレンダー https://fx.minkabu.jp/indicators?date=2026-11-30 (独・消費者物価速報 11月 HICP前年比:前回2.9%・予想2.7%・結果2.7%、22:00) 取得2026-12-02 04:3x〜04:5x JST",
+    "ユーロスタット『Euro area annual inflation down to 3.7%』2026-12-01 https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap 取得2026-12-02 04:3x〜04:5x JST",
+    "data/runlog.json 2026-11-27・2026-11-28の申し送り(『P-E305は12/1朝に独物価速報を確認して適用』)"
+   ],
+   "status": "仮説",
+   "adoption_count": 0
   }
  ]
 }
